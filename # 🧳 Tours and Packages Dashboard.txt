@@ -1,0 +1,17 @@
+# 🧳 Tours and Packages Dashboard (Power BI)
+
+## 📊 Project Overview
+This dashboard provides an analytical overview of tours and travel packages. It helps to visualize  trends, customer preferences, and revenue performance across different destinations.
+
+## 🎯 Objectives
+- Identify top-performing tour packages
+- comparing  season wise packages
+- Compare destination-wise  price
+- Track hotel rating and transport type
+
+## 🧰 Tools Used
+- **Power BI** – Data visualization and dashboard creation  
+- **Excel  – Data Cleaning
+- **DAX** – For calculated KPIs  
+
+## 🗂️ Folder Structure
